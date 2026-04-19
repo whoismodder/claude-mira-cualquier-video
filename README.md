@@ -37,11 +37,21 @@ Claude se encarga del resto: descarga, transcribe, detecta los momentos importan
 
 ## Cómo la instalás (5 minutos)
 
-### 1. Clonás este repo en tu carpeta de skills de Claude
+### 1. Instalás la skill en Claude Code
+
+**Opción A — con un solo comando (recomendada):**
+
+```bash
+npx skills add whoismodder/claude-mira-cualquier-video -a claude-code -g
+```
+
+Eso es todo. El comando usa el [CLI de skills.sh](https://skills.sh/) para descargar e instalar la skill en `~/.claude/skills/` automáticamente.
+
+**Opción B — clonando el repo a mano:**
 
 ```bash
 git clone https://github.com/whoismodder/claude-mira-cualquier-video.git /tmp/claude-video-tmp
-mv /tmp/claude-video-tmp/aprender-video ~/.claude/skills/
+mv /tmp/claude-video-tmp/skills/aprender-video ~/.claude/skills/
 rm -rf /tmp/claude-video-tmp
 ```
 
